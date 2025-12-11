@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.linkspadge {
+  @media screen and (max-width: 767px) {
+    display: none;
+  }
+
+
+
+
+
+}
+section {
+  @media screen and (max-width: 767px) {
+margin-top: 0px;
+     display: flex;
+     flex-wrap: wrap;
+  }
+
+  @media screen and (min-width:767px) and (max-width: 1440px) {
+margin-top: 100px;
+margin-bottom: 100px;
+  }
+
+
+
+
+
+}
+.right {
+  @media screen and (max-width: 767px) {
+    width: 70vh;
+  }
+}
+.slider {
+  @media screen and (max-width: 767px) {
+    width: 70vh;
+    display: none;
+  }
+   @media screen and (min-width: 767px) and (max-width: 1023px) {
+    gap: 0px;
+  }
+}
+.panerimg {
+  @media screen and (max-width: 767px) {
+    height: 30px;
+    width: 60px;
+    gap: 0px;
+    display: none;
+  }
+   @media screen and (min-width: 767px) and (max-width: 1023px) {
+    width: 60px;
+    height: 10px;
+    
+  }
+}
+.left {
+ @media screen and (max-width: 767px) {
+    width: 60vh;
+    gap: 0px;
+    
+  }
+   @media screen and (min-width: 767px) and (max-width: 1023px) {
+/* display: none; */
+margin-top: 30px;
+
+  }
+}
+nav {
+  @media screen and (max-width: 767px) {
+    height: 5vh;
+  }
+}
+.paner {
+  @media screen and (max-width: 767px) {
+    width: 100%;
+  }
+}
+.hrline {
+  @media screen and (max-width: 767px) {
+    display: none;
+  }
+}
+.menuicon{
+
+  @media screen and (max-width: 767px) {
+    display: flex;
+    margin-top: 9px;
+  }
+
+  @media screen and (min-width:767px) and (max-width: 1440px) {
+    display: none;
+  }
+
+ 
+
+
+}
+.hrline {
+  @media screen and (max-width: 767px) {
+    display: none;
+    
+  }
+
+  @media screen and (min-width:767px) and (max-width: 1440px) {
+    display: flex;
+  }
+
+ 
+}
+.navpar{
+  @media screen and (max-width: 767px) {
+    gap: 20px;
+    padding-left: 100px;
+  }
+
+
+}
